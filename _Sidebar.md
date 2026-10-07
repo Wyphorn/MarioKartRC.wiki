@@ -2,6 +2,7 @@
 
 **Überblick**
 - [[Systemüberblick]]
+- [[Spielmodi]]
 
 **Hardware**
 - Fernbedienung *(folgt)*
