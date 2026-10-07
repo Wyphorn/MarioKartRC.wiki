@@ -41,11 +41,11 @@ Die wichtigen Teile mit Bestellnummer:
 | Teil | Hinweis |
 |---|---|
 | Carrera-RC-Auto (2013) | Basis: Karosserie, Fahrwerk, Motor, Getriebe |
-| ESP32-C6-SuperMini | Ich nutze das Board von MakerGO. Es gibt Varianten, prüf die Pinbelegung gegen den Footprint. |
-| BTS7960-Motortreibermodul | das übliche Modul mit Schraubklemmen und 2×4-Stiftleiste |
+| ESP32-C6-SuperMini | Ich nutze das Board von MakerGO ([meins](https://www.amazon.de/dp/B0FKH2M99L)). Es gibt Varianten, prüf die Pinbelegung gegen den Footprint. |
+| BTS7960-Motortreibermodul | das übliche Modul mit Schraubklemmen und 2×4-Stiftleiste, [meins](https://de.aliexpress.com/item/1005010250666602.html) |
 | Servo Multiplex MS-12022 MG DIGI | dazu ein gedruckter Halter für deinen Chassis-Typ |
 | DFPlayer Mini + microSD-Karte + Lautsprecher | [meine Lautsprecher](https://www.amazon.de/dp/B0CMQCQQV4) |
-| LSM6DS3-Breakout | 7-polige Variante |
+| LSM6DS3-Breakout | 7-polige Variante, [meins](https://de.aliexpress.com/item/1005008671494591.html) |
 | 4-fach DIP-Schalter | Figurenwahl, [meine](https://www.amazon.de/dp/B0DP8MK9TB) |
 | 10× WS2812B | in Kopf und Körper der Figur |
 | 3× IR-LED 940 nm | Typ noch offen, siehe [[Strecke und IR-System|Strecke-und-IR-System]] |
@@ -57,12 +57,12 @@ Die wichtigen Teile mit Bestellnummer:
 
 | Teil | Hinweis |
 |---|---|
-| ESP32-C6-SuperMini | wie im Auto |
-| ADS1115-Breakout | Modul mit eigenen I²C-Pull-ups, Adresse 0x48 |
-| Display 1,9" IPS 170 × 320, ST7789, SPI | ohne eigenen Spannungsregler, läuft an 3,3 V |
-| 2× PS2-Analogstick-Modul | |
+| ESP32-C6-SuperMini | wie im Auto, [meins](https://www.amazon.de/dp/B0FKH2M99L) |
+| ADS1115-Breakout | Modul mit eigenen I²C-Pull-ups, Adresse 0x48, [meins](https://de.aliexpress.com/item/1005008768714509.html) |
+| Display 1,9" IPS 170 × 320, ST7789, SPI | ohne eigenen Spannungsregler, läuft an 3,3 V, [meins](https://de.aliexpress.com/item/1005007298032441.html) |
+| 2× PS2-Analogstick-Modul | [meine](https://de.aliexpress.com/item/1005005496037039.html) |
 | 2× ERM-Vibrationsmotor 28 × 12 mm, 3–6 V | [meine](https://www.amazon.de/dp/B085G37426) |
-| 4× Taster 12 × 12 mm, THT | für die Tasterplatine |
+| 4× Taster 12 × 12 mm, THT | für die Tasterplatine, [meine](https://de.aliexpress.com/item/1005005924012567.html) |
 | Schiebeschalter 2P3T, 8 Pins | aus / Game / Direct, [meine](https://www.amazon.de/dp/B01N6U155N) |
 | 1× 18650 + Halter | |
 | JST-XH-Kabel | Sticks (5-polig), Display (8-polig), Tasterplatine (5-polig) |
