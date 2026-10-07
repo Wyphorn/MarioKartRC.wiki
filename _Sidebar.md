@@ -5,8 +5,8 @@
 - [[Spielmodi]]
 
 **Hardware**
-- Fernbedienung *(folgt)*
-- Tasterplatine *(folgt)*
+- [[Fernbedienung]]
+- [[Tasterplatine]]
 - Kart-Board *(folgt)*
 - Schalter-Platinchen *(folgt)*
 
