@@ -15,6 +15,12 @@ Ich bin ohne Vorkenntnisse in KiCad und SMD-Löten in dieses Projekt gestartet. 
 - An engen Gehäusen mit Messklemmen statt freier Spitzen messen.
 - Ein Hauptschalter sollte die Batterie wirklich trennen, nicht nur ein Steuersignal schalten. Daraus ist das [[Schalter-Platinchen]] entstanden.
 
+### Dünner Lötdraht für SMD
+
+Das Kart-Board V1 war meine erste SMD-Platine, und die Lötstellen sahen entsprechend aus.
+
+**Was ich mitnehme:** **Nimm für SMD einen dünnen Lötdraht.** Mit dickem Draht landet viel zu viel Zinn auf den winzigen Pads, und benachbarte Pins verbinden sich. Mit dünnem Draht dosierst du viel feiner. Das erleichtert das Leben ungemein.
+
 ### Die verkehrt herum gezeichnete Diode
 
 **Was passiert ist:** Auf der [Fernbedienung](Fernbedienung) V1 sitzt eine Freilaufdiode für die Vibrationsmotoren. Beim Durchsehen des fertigen Layouts fiel auf: Sie ist im Footprint genau falsch herum angeschlossen. Eingelötet wie auf dem Bestückungsdruck hätte sie beim Rumble leitend den Transistor überlastet und die Spannungsspitze beim Abschalten nicht abgefangen.
