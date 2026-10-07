@@ -129,11 +129,11 @@ Die 18650-Zellen sind **ungeschützt**. Auto und Fernbedienung haben einen Tiefe
 
 ## Sounds und SD-Karte
 
-Die Sounds sind **nicht im Repo**. Sie stammen aus dem Internet, und die Rechte liegen nicht bei mir. Du findest sie hier: *Quelle folgt.*
+Die Sounds sind **nicht im Repo**. Die Rechte liegen bei Nintendo. Meine stammen aus der Sammlung zu Mario Kart 64 bei **The Sounds Resource**: <https://sounds.spriters-resource.com/nintendo_64/mariokart64/>
 
-Die SD-Karte wird mit FAT32 formatiert. Ordner sind **zweistellig**, Dateien **dreistellig**, sonst findet der DFPlayer sie nicht:
+Die SD-Karte wird mit FAT32 formatiert. Ordner sind **zweistellig**, Dateien **dreistellig** (`02/004.mp3`), sonst findet der DFPlayer sie nicht. Die Ordnernummer ist die Nummer der Figur aus der DIP-Tabelle auf [[Kart-Board]].
 
-| Ordner | Inhalt | fröhlich (Blau) | traurig (Akku leer) |
+| Ordner | Figur | fröhlich (Blau) | traurig (Akku leer) |
 |---|---|---|---|
 | `01` | Mario | 001, 002, 004 | 003, 005 |
 | `02` | Luigi | 001, 002, 004 | 003, 005 |
@@ -143,6 +143,28 @@ Die SD-Karte wird mit FAT32 formatiert. Ordner sind **zweistellig**, Dateien **d
 | `06` | Peach | 001, 002, 004 | 003, 005 |
 | `07` | Toad | 001, 002, 004 | 004, 005 |
 | `08` | Rosalina | 001, 002, 004 | 004, 005 |
-| `09` | Spiel-Sounds | `001.mp3` Banane, `007.wav` Stern-Lied (für das pulsierende Licht) | |
 
-Welche Datei fröhlich und welche traurig ist, steht in `kJoy_…` / `kSad_…` in `car-firmware/src/main.cpp`. Nimmst du andere Sounds, passt du dort die Nummern an.
+Für Rosalina habe ich noch keine eigenen Sounds, Mario Kart 64 kennt sie nicht.
+
+**Deine eigene Auswahl:** Du musst dich nicht an fünf Dateien halten. Pack in jeden Ordner so viele Sounds, wie du für die Figur findest, nummeriert ab `001`, und trag dann in `car-firmware/src/main.cpp` ein, welche Nummern fröhlich und welche traurig sind:
+
+```cpp
+static const uint8_t kJoy_Mario[] = {1,2,4};   // Blau: zufällig einer davon
+static const uint8_t kSad_Mario[] = {3,5};     // Akku leer
+```
+
+Die **erste** Nummer in `kJoy_…` ist zugleich der Erkennungssound beim Einschalten und beim Umstellen der Figur.
+
+### Ordner `09`: Spiel-Sounds
+
+| Datei | Sound | genutzt |
+|---|---|---|
+| `001.mp3` | Banane | vorgesehen |
+| `002.mp3` | Stern, kurz | – |
+| `003.mp3` | Federsprung | – |
+| `004.mp3` | Countdown zum Rennstart | – |
+| `005.mp3` | Ankündigung eines Rennens | – |
+| `006.mp3` | Startsound des Spiels | – |
+| `007.wav` | Stern-Lied, viermal hintereinander (12,4 s) | Grün im Direct Mode, auch für das pulsierende Licht |
+
+Viele davon wird später eher die Basisstation abspielen als das Auto. Fürs Auto fehlen noch Sounds wie „von einem Panzer getroffen“.
