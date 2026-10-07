@@ -31,7 +31,7 @@ Die Stickwerte werden auf −100 bis +100 umgerechnet, getrennt für jede Richtu
 
 **Sticks:** Normalerweise gibt der linke Stick mit vor/zurück Gas, der rechte lenkt mit links/rechts. Im Menü lässt sich das tauschen.
 
-**Tasten:** Ein einzelner Tastendruck geht beim **Loslassen** ans Auto. Was er dort auslöst, entscheidet das Auto. Siehe [[Tasterplatine]] und „Firmware Kart“ *(folgt)*. Tastendrücke, die im Menü beginnen, kommen nie beim Auto an. Sonst würde zum Beispiel das Verlassen des Menüs mit Rot nebenbei das Licht umschalten.
+**Tasten:** Ein einzelner Tastendruck geht beim **Loslassen** ans Auto. Was er dort auslöst, entscheidet das Auto. Siehe [[Tasterplatine]] und [[Firmware Kart|Firmware-Kart]]. Tastendrücke, die im Menü beginnen, kommen nie beim Auto an. Sonst würde zum Beispiel das Verlassen des Menüs mit Rot nebenbei das Licht umschalten.
 
 | Kombination | Wirkung |
 |---|---|
@@ -66,7 +66,7 @@ Neun Einträge, von denen sechs gleichzeitig sichtbar sind, gescrollt wird mit d
 
 ### Firmware-Update des Autos
 
-Das Auto hat keine Tasten und steckt im Chassis. Deshalb schickt die Fernbedienung es in den Update-Modus: **Firmware-Update → Auto** und mit Grün bestätigen. Das geht nur im Direct Mode mit verbundenem Auto. Das Auto meldet sich danach in einem WLAN an, und du spielst die neue Firmware vom PC aus auf. Die Fernbedienung zeigt dir den Namen des Autos und wartet, bis es zurück ist. Details unter „Firmware Kart“ *(folgt)*.
+Das Auto hat keine Tasten und steckt im Chassis. Deshalb schickt die Fernbedienung es in den Update-Modus: **Firmware-Update → Auto** und mit Grün bestätigen. Das geht nur im Direct Mode mit verbundenem Auto. Das Auto meldet sich danach in einem WLAN an, und du spielst die neue Firmware vom PC aus auf. Die Fernbedienung zeigt dir den Namen des Autos und wartet, bis es zurück ist. Details unter [[Firmware Kart|Firmware-Kart]].
 
 Ein Update der Fernbedienung selbst über WLAN ist geplant, aber noch nicht fertig. Bis dahin wird sie per USB geflasht.
 

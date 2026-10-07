@@ -12,7 +12,7 @@
 
 **Software**
 - [[Firmware Fernbedienung|Firmware-Fernbedienung]]
-- Firmware Kart *(folgt)*
+- [[Firmware Kart|Firmware-Kart]]
 
 **Strecke**
 - Strecke und IR-System *(folgt)*
