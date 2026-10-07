@@ -18,7 +18,7 @@
 - Strecke und IR-System *(folgt)*
 
 **Sonstiges**
-- Pannen und Lehren *(folgt)*
+- [[Pannen und Lehren|Pannen-und-Lehren]]
 - Nachbauen *(folgt)*
 
 ---
