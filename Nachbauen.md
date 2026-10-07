@@ -43,15 +43,15 @@ Die wichtigen Teile mit Bestellnummer:
 | Carrera-RC-Auto (2013) | Basis: Karosserie, Fahrwerk, Motor, Getriebe |
 | ESP32-C6-SuperMini | Ich nutze das Board von MakerGO ([meins](https://www.amazon.de/dp/B0FKH2M99L)). Es gibt Varianten, prüf die Pinbelegung gegen den Footprint. |
 | BTS7960-Motortreibermodul | das übliche Modul mit Schraubklemmen und 2×4-Stiftleiste, [meins](https://de.aliexpress.com/item/1005010250666602.html) |
-| Servo Multiplex MS-12022 MG DIGI | dazu ein gedruckter Halter für deinen Chassis-Typ |
-| DFPlayer Mini + microSD-Karte + Lautsprecher | [meine Lautsprecher](https://www.amazon.de/dp/B0CMQCQQV4) |
+| Servo Multiplex MS-12022 MG DIGI | [direkt bei Multiplex](https://shop.multiplex-rc.de/de/servo-ms-12022-mg-digi-p2637/), dazu ein gedruckter Halter für deinen Chassis-Typ |
+| DFPlayer Mini + microSD-Karte + Lautsprecher | [mein DFPlayer](https://de.aliexpress.com/item/1005008209885534.html), [meine Lautsprecher](https://www.amazon.de/dp/B0CMQCQQV4) |
 | LSM6DS3-Breakout | 7-polige Variante, [meins](https://de.aliexpress.com/item/1005008671494591.html) |
 | 4-fach DIP-Schalter | Figurenwahl, [meine](https://www.amazon.de/dp/B0DP8MK9TB) |
-| 10× WS2812B | in Kopf und Körper der Figur |
+| 10× WS2812B | 3 als kleiner Ring im Kopf, 7 im Körper der Figur, [meine](https://de.aliexpress.com/item/1005007580679026.html) |
 | 3× IR-LED 940 nm | Typ noch offen, siehe [[Strecke und IR-System|Strecke-und-IR-System]] |
-| 2× 18650 + Halter | ich nutze Murata VTC6 (3120 mAh), Halter mit gedrucktem Adapter im Akkufach |
+| 2× 18650 + Halter | ich nutze Murata VTC6 (3120 mAh), [mein Halter](https://de.aliexpress.com/item/1005008803291008.html) mit gedrucktem Adapter im Akkufach |
 | Schiebeschalter 2P3T, 8 Pins | [meine](https://www.amazon.de/dp/B01N6U155N), dieselben wie in der Fernbedienung |
-| 8-poliges Flachbandkabel mit IDC-Steckern | Kart-Board ↔ Schalter-Platinchen |
+| 8-poliges Flachbandkabel mit IDC-Steckern | Kart-Board ↔ Schalter-Platinchen. Meins kommt aus der Grabbelkiste: zwei IDC-Buchsen 2×4, Raster 2,54 mm, selbst verpresst (vorher durchpiepen!). |
 
 **Fernbedienung:**
 
@@ -64,7 +64,7 @@ Die wichtigen Teile mit Bestellnummer:
 | 2× ERM-Vibrationsmotor 28 × 12 mm, 3–6 V | [meine](https://www.amazon.de/dp/B085G37426) |
 | 4× Taster 12 × 12 mm, THT | für die Tasterplatine, [meine](https://de.aliexpress.com/item/1005005924012567.html) |
 | Schiebeschalter 2P3T, 8 Pins | aus / Game / Direct, [meine](https://www.amazon.de/dp/B01N6U155N) |
-| 1× 18650 + Halter | |
+| 1× 18650 + Halter | [mein Halter](https://de.aliexpress.com/item/1005008803291008.html) |
 | JST-XH-Kabel | Sticks (5-polig), Display (8-polig), Tasterplatine (5-polig) |
 
 **Kabel:** Für Akku- und Motorleitungen im ganzen Projekt **20 AWG**, und zwar **feindrähtige Silikonlitze**, wie sie im RC-Bereich üblich ist ([meine](https://www.amazon.de/dp/B0DGV5ZM25)). Steifer PVC-Draht drückt auf 3 cm den Akkuhalter weg. Kleine Abgänge wie LEDs, Lautsprecher und Licht kommen in Stiftleisten-Bohrungen.
