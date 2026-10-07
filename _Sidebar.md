@@ -1,7 +1,7 @@
 **[[Start|Home]]**
 
 **Überblick**
-- Systemüberblick *(folgt)*
+- [[Systemüberblick]]
 
 **Hardware**
 - Fernbedienung *(folgt)*
