@@ -11,7 +11,7 @@
 - [[Schalter-Platinchen]]
 
 **Software**
-- Firmware Fernbedienung *(folgt)*
+- [[Firmware Fernbedienung|Firmware-Fernbedienung]]
 - Firmware Kart *(folgt)*
 
 **Strecke**

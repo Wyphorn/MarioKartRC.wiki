@@ -21,7 +21,7 @@ Für die Taster gab es keinen passenden KiCad-Footprint. Ich habe ihn nach der H
 | Grün | Stern: Musik, Regenbogen in der Figur und pulsierendes Licht |
 | Gelb | noch frei |
 
-Im Menü der Fernbedienung bestätigst du mit Grün und gehst mit Rot zurück. Was die Tasten im Game Mode tun, ist noch offen. Mehr dazu unter „Firmware Fernbedienung“ *(folgt)* und [[Spielmodi]].
+Im Menü der Fernbedienung bestätigst du mit Grün und gehst mit Rot zurück. Was die Tasten im Game Mode tun, ist noch offen. Mehr dazu unter [[Firmware Fernbedienung|Firmware-Fernbedienung]] und [[Spielmodi]].
 
 ## Dateien
 
