@@ -4,7 +4,7 @@ Auf dieser Seite siehst du, aus welchen Teilen das System besteht und wie sie mi
 
 | Baustein | Was es ist | Stand |
 |---|---|---|
-| **[[Auto|Kart-Board]]** | Umgebautes Carrera-RC-Auto mit ESP32-C6, Motortreiber, Lenkservo, Lagesensor, Soundmodul und einer leuchtenden Figur | fährt |
+| **[Auto](Kart-Board)** | Umgebautes Carrera-RC-Auto mit ESP32-C6, Motortreiber, Lenkservo, Lagesensor, Soundmodul und einer leuchtenden Figur | fährt |
 | **[[Fernbedienung]]** | Selbstbau mit ESP32-C6, zwei Analogsticks, Display, vier Tasten, Rumble und einer 18650-Zelle | fährt |
 | **Basisstation** | Raspberry Pi 5, der das Spiel leitet, mit mehreren ESP32-S3 als Funkbrücken | Planung |
 | **Strecke** | Tore und Bodenplatten mit Infrarot-Empfängern, verbunden per CAN-Bus | Planung |
