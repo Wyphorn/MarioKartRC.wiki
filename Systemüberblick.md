@@ -78,7 +78,7 @@ Jedes Auto sendet von unten eine Infrarot-Kennung. Fährt es über ein Tor oder 
 
 **Geplant:** Vier ESP32-S3 hängen per USB am Pi. Drei funken auf den Kanälen 1, 6 und 11, die sich nicht überlappen, und teilen sich die bis zu acht Autos. Der vierte steht als Ersatz bereit: Fällt eine Brücke aus, übernimmt er ihren Kanal und ihre Adresse, und die Autos merken nichts davon.
 
-Als zweite Spielart steht **„Hunter“** auf meinem Plan. Ein Auto ist Hunter, und wen es rammt, der wird neuer Hunter. Wer am Ende insgesamt am kürzesten Hunter war, gewinnt. Wen der Hunter getroffen hat, erkennen die Autos selbst: Beim Zusammenstoß sendet das gerammte Auto kurz ein Bluetooth-Signal, und der Hunter nimmt das stärkste.
+Als zweite Spielart steht **„Hunter“** auf meinem Plan. Ein Auto ist Hunter, und wen es rammt, der wird neuer Hunter. Wer am Ende insgesamt am kürzesten Hunter war, gewinnt. Wen der Hunter getroffen hat, erkennen die Autos selbst: Beim Zusammenstoß sendet das gerammte Auto kurz ein Bluetooth-Signal. Der Hunter identifiziert das stärkste Signal und meldet es an die Basis. Die Basis entscheidet dann, ob der Hunter wechselt. Wer gerade Hunter ist, zeigt sein Auto mit Licht und Sound an.
 
 ## Wie Fernbedienung und Auto zueinander finden
 
