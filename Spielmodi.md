@@ -1,6 +1,6 @@
 Alles auf dieser Seite gilt für den **Game Mode**. Er braucht die Basisstation, und die ist noch in Planung. Hier sammle ich, was ich mit dem System spielen will. Wie die Technik dahinter funktioniert, steht im [[Systemüberblick]].
 
-Allen Modi gemeinsam: Die Basisstation sitzt zwischen Fernbedienung und Auto und kann jeden Steuerbefehl verändern, also Gas, Lenkung und Höchstgeschwindigkeit. Sie kann außerdem Rumble, Licht und Sound auslösen und dir Infos auf das Display der Fernbedienung schicken. Mehr braucht ein Spielmodus nicht.
+Allen Modi gemeinsam: Die Basisstation sitzt zwischen [[Fernbedienung]] und [[Auto|Kart-Board]] und kann jeden Steuerbefehl verändern, also Gas, Lenkung und Höchstgeschwindigkeit. Sie kann außerdem Rumble, Licht und Sound auslösen und dir Infos auf das Display der Fernbedienung schicken. Mehr braucht ein Spielmodus nicht.
 
 ## Rennen
 

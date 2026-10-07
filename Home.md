@@ -6,8 +6,8 @@
 
 ## Worum es geht
 
-- **Autos:** umgebaute Carrera-RC-Autos (Baujahr 2013) mit neuer Elektronik: ESP32-C6, Motortreiber, Lenkservo, Beschleunigungssensor für Zusammenstöße, Soundmodul, LEDs in der Figur.
-- **Fernbedienung:** komplett selbst gebaut. Zwei Analogsticks, Display, Rumble, eine 18650-Zelle.
+- **[[Autos|Kart-Board]]:** umgebaute Carrera-RC-Autos (Baujahr 2013) mit neuer Elektronik: ESP32-C6, Motortreiber, Lenkservo, Beschleunigungssensor für Zusammenstöße, Soundmodul, LEDs in der Figur.
+- **[[Fernbedienung]]:** komplett selbst gebaut. Zwei Analogsticks, Display, Rumble, eine 18650-Zelle.
 - **Funk:** ESP-NOW. Das ist schnell, kommt ohne WLAN-Router aus und hat genug Reichweite für eine Strecke auf der Straße.
 - **Strecke** *(in Planung)*: Tore und Bodenplatten mit Infrarot-Empfängern erkennen, welches Auto vorbeifährt. Ein Raspberry Pi verteilt Items und zählt die Runden.
 
@@ -20,7 +20,7 @@ Es gibt zwei Spielarten. Im **Direct Mode** steuert die Fernbedienung ihr Auto d
 | Firmware Auto | läuft: Fahren, Lenken, Licht, Sound, Zusammenstöße, Akkuschutz, Update über WLAN |
 | Firmware Fernbedienung | läuft: Steuerung, Menü, Kalibrierung, Rumble, Akkuschutz |
 | Platinen V1 (Auto, Fernbedienung) | gebaut und im Einsatz, mit Nacharbeiten |
-| Platinen V2 + Schalter-Platinchen + Tasterplatine | bestellt |
+| Platinen V2 + [[Schalter-Platinchen]] + [[Tasterplatine]] | bestellt |
 | Strecke, IR-Erkennung, Basisstation | Planung |
 
 ## Wie das entsteht

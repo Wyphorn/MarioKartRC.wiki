@@ -33,10 +33,10 @@ Basis sind **Carrera-RC-Autos von 2013**. Das System ist für acht Autos gleichz
               Hauptschalter)       └──► Kart-Board: AP63205 ──► 5 V ──► C6-Modul (macht selbst 3,3 V), Servo, DFPlayer, LEDs
 ```
 
-- Der **AP63205** macht aus 5,0–8,4 V saubere 5 V mit bis zu 2 A. Beschaltung nach Datenblatt: 10 µF am Eingang, 4,7-µH-Spule (Bourns SRN6045-4R7Y), 22 µF am Ausgang. Sein Enable-Pin liegt fest an der Batterie: An und aus schaltet das Schalter-Platinchen.
+- Der **AP63205** macht aus 5,0–8,4 V saubere 5 V mit bis zu 2 A. Beschaltung nach Datenblatt: 10 µF am Eingang, 4,7-µH-Spule (Bourns SRN6045-4R7Y), 22 µF am Ausgang. Sein Enable-Pin liegt fest an der Batterie: An und aus schaltet das [[Schalter-Platinchen]].
 - **Puffer an jeder Last mit Stromspitzen:** 220 µF + 22 µF direkt am Servostecker, dazu 100 nF und 22 µF an der 5-V-Schiene. Auf V1 fehlten diese Kondensatoren (siehe unten).
-- **Der Motorstrom läuft nie über das Kart-Board.** Er geht vom Schalter-Platinchen direkt zum BTS7960.
-- **Akku messen:** Ein Teiler aus 100 kΩ und 47 kΩ macht aus maximal 8,4 V rund 2,7 V für den ADC. Dazu kommen 100 nF, aus demselben Grund wie bei der Fernbedienung: Ohne den Kondensator misst der ADC zu wenig.
+- **Der Motorstrom läuft nie über das Kart-Board.** Er geht vom [[Schalter-Platinchen]] direkt zum BTS7960.
+- **Akku messen:** Ein Teiler aus 100 kΩ und 47 kΩ macht aus maximal 8,4 V rund 2,7 V für den ADC. Dazu kommen 100 nF, aus demselben Grund wie bei der [[Fernbedienung]]: Ohne den Kondensator misst der ADC zu wenig.
 - **Tiefentladeschutz:** Die Zellen sind ungeschützt. Unter 6,6 V leuchtet die Status-LED gelb. Bleibt die Spannung 30 s lang unter 6,4 V (3,2 V pro Zelle), hält das Auto an, spielt einen traurigen Sound und legt sich schlafen.
 
 ## Motor
@@ -47,7 +47,7 @@ Die Enable-Eingänge des Moduls liegen fest auf 5 V. Die Logik des Moduls arbeit
 
 ## Lenkung
 
-Der Servo hängt an einem 3-poligen JST-XH-Stecker und bekommt ein normales Servosignal (50 Hz, 1000–2000 µs). Wichtig: **Der Servo darf nie gegen den mechanischen Anschlag der Lenkung drücken.** Deshalb fährst du über die Fernbedienung einmal links, rechts und geradeaus an, und das Auto speichert sich diese drei Werte. Unabhängig davon begrenzt die Firmware hart auf 900–2100 µs.
+Der Servo hängt an einem 3-poligen JST-XH-Stecker und bekommt ein normales Servosignal (50 Hz, 1000–2000 µs). Wichtig: **Der Servo darf nie gegen den mechanischen Anschlag der Lenkung drücken.** Deshalb fährst du über die [[Fernbedienung]] einmal links, rechts und geradeaus an, und das Auto speichert sich diese drei Werte. Unabhängig davon begrenzt die Firmware hart auf 900–2100 µs.
 
 ## Zusammenstöße erkennen
 
@@ -68,7 +68,7 @@ Der **DFPlayer Mini** spielt MP3- und WAV-Dateien von einer microSD-Karte und tr
 - **Front weiß und Heck rot** schaltet ein gemeinsamer Transistor. Das Licht ist dimmbar: Beim Stern pulsiert es im Takt der Musik.
 - Das **Rückfahrlicht** geht automatisch an, wenn du rückwärts fährst.
 - **IR-LEDs:** Drei LEDs auf der Unterseite senden später die Kennung des Autos an die Strecke. Treiber und Stecker sind auf dem Board, den LED-Typ suche ich noch aus.
-- **WS2812B-Kette:** Die erste LED ist die Status-LED, dahinter folgen die zehn LEDs im Kopf der Figur. Die Datenleitung geht mit 330 Ω in Reihe über das Flachbandkabel zum Schalter-Platinchen, wo die Kette beginnt.
+- **WS2812B-Kette:** Die erste LED ist die Status-LED, dahinter folgen die zehn LEDs im Kopf der Figur. Die Datenleitung geht mit 330 Ω in Reihe über das Flachbandkabel zum [[Schalter-Platinchen]], wo die Kette beginnt.
 
 Alle drei Lichtausgänge schalten über einen MMBT2222A mit 1 kΩ an der Basis und 10 kΩ nach GND. So sind sie beim Einschalten sicher aus.
 
@@ -124,12 +124,12 @@ Das Kart-Board V1 war meine erste SMD-Platine, und es fährt. Ein paar Dinge hab
 
 | Problem an V1 | Folge | Lösung in V2 |
 |---|---|---|
-| Hauptschalter schaltete nur den Enable-Pin des 5-V-Reglers | Das Auto ging von selbst an, sogar direkt beim Einlegen der Akkus. Vermutlich ein Leckstrom über Lötrückstände neben dem Enable-Pin. | Schalter-Platinchen mit zwei MOSFETs trennt die Batterie wirklich. |
+| Hauptschalter schaltete nur den Enable-Pin des 5-V-Reglers | Das Auto ging von selbst an, sogar direkt beim Einlegen der Akkus. Vermutlich ein Leckstrom über Lötrückstände neben dem Enable-Pin. | [[Schalter-Platinchen]] mit zwei MOSFETs trennt die Batterie wirklich. |
 | Beim Messen ist mir die Messspitze abgerutscht | Leiterbahn am Enable-Pin durchgebrannt, mit Draht geflickt | (Mensch-Problem, aber siehe oben: Enable hängt jetzt fest an der Batterie) |
-| Kein Verpolschutz vor dem BTS7960 | Verkehrt eingelegte Zellen hätten über den Motortreiber einen Kurzschluss gemacht. | Verpolschutz auf dem Schalter-Platinchen |
+| Kein Verpolschutz vor dem BTS7960 | Verkehrt eingelegte Zellen hätten über den Motortreiber einen Kurzschluss gemacht. | Verpolschutz auf dem [[Schalter-Platinchen]] |
 | Stützkondensatoren an Servo, DFPlayer, LEDs und C6 fehlten, ebenso der Kondensator am Akku-ADC | Risiko für Aussetzer und falsche Akkuwerte | alle ergänzt |
-| Federkontakte im Akkuhalter reißen bei harten Stößen kurz ab | Das Auto startete nach Crashes und Sprüngen neu. | Puffer-Elko hinter einer Diode auf dem Schalter-Platinchen |
-| Status-LED auf dem Kart-Board | schlecht sichtbar in der Einbaulage | sitzt jetzt auf dem Schalter-Platinchen |
+| Federkontakte im Akkuhalter reißen bei harten Stößen kurz ab | Das Auto startete nach Crashes und Sprüngen neu. | Puffer-Elko hinter einer Diode auf dem [[Schalter-Platinchen]] |
+| Status-LED auf dem Kart-Board | schlecht sichtbar in der Einbaulage | sitzt jetzt auf dem [[Schalter-Platinchen]] |
 | Lötanschluss für 1,5 mm² Litze | 20-AWG-Litze hat zu viel Spiel | Anschluss für 0,75 mm² |
 
 Dazu kam ein falsch verpresstes Flachbandkabel zum Motortreiber, das die 5-V-Schiene so stark belastet hat, dass der Regler in die Strombegrenzung ging. Mehr dazu unter [[Pannen und Lehren|Pannen-und-Lehren]].

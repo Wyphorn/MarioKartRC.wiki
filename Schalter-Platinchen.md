@@ -50,11 +50,11 @@ Bei harten Stößen und beim Aufkommen nach Sprüngen heben die Federkontakte im
 Zwei Dinge musst du beim Nachbau wissen:
 
 - **Der Elko ist optional.** Er wird nur gebraucht, wenn dein Auto trotz gut gesicherter Zellen bei Stößen neu startet. Sichere die Zellen zuerst mechanisch, zum Beispiel mit einem Klett- oder Gummiband. Nachrüsten kannst du ihn jederzeit, ohne die Firmware zu ändern.
-- **Die Diode solltest du bestücken.** Sie kostet etwa 0,3 V, die Akku-Messung auf dem Kart-Board misst also 0,3 V zu wenig. Die Firmware gleicht das aus (`BAT_DIODE_DROP_V` in `car-firmware/src/main.cpp`). **Ersetzt du die Diode durch eine Drahtbrücke, setz den Wert auf 0.** Sonst zeigt das Auto zu viel Spannung an, und der Tiefentladeschutz greift zu spät.
+- **Die Diode solltest du bestücken.** Sie kostet etwa 0,3 V, die Akku-Messung auf dem [[Kart-Board]] misst also 0,3 V zu wenig. Die Firmware gleicht das aus (`BAT_DIODE_DROP_V` in `car-firmware/src/main.cpp`). **Ersetzt du die Diode durch eine Drahtbrücke, setz den Wert auf 0.** Sonst zeigt das Auto zu viel Spannung an, und der Tiefentladeschutz greift zu spät.
 
 ## Status-LED und Figur
 
-Die Status-LED (WS2812B) sitzt hier und nicht auf dem Kart-Board, weil sie hier im eingebauten Zustand zu sehen ist. Ihre Daten kommen über das Flachbandkabel vom Kart-Board. Hinter ihr geht die Kette über einen 3-poligen Anschluss weiter zu den zehn LEDs im Kopf der Figur. Die Figur zieht bis zu 0,6 A. Deshalb hat das Flachbandkabel zwei GND-Adern.
+Die Status-LED (WS2812B) sitzt hier und nicht auf dem [[Kart-Board]], weil sie hier im eingebauten Zustand zu sehen ist. Ihre Daten kommen über das Flachbandkabel vom Kart-Board. Hinter ihr geht die Kette über einen 3-poligen Anschluss weiter zu den zehn LEDs im Kopf der Figur. Die Figur zieht bis zu 0,6 A. Deshalb hat das Flachbandkabel zwei GND-Adern.
 
 ## Anschlüsse
 
