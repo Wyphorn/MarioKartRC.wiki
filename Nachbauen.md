@@ -6,7 +6,7 @@ Du willst das nachbauen? Sehr gern. Hier steht, was du brauchst, wo du es herbek
 
 Pro Spieler: **ein Auto** und **eine Fernbedienung**. Das ergibt vier Platinen: [[Kart-Board]] und [[Schalter-Platinchen]] fürs Auto, [[Fernbedienung]] und [[Tasterplatine]] für die Fernbedienung.
 
-Wo immer möglich, haben die Bauteile eine feste Bestellnummer eines Herstellers mit Datenblatt. Module wie das ESP32-Board, das Display oder der Motortreiber und Kleinteile wie Schiebeschalter und Akkukontakte gibt es aber nur als Handelsware. Achte dort beim Kauf auf Maße und Pinbelegung.
+Wo immer möglich, haben die Bauteile eine feste Bestellnummer eines Herstellers mit Datenblatt. Module wie das ESP32-Board, das Display oder der Motortreiber und Kleinteile wie Schiebeschalter und Akkukontakte gibt es aber nur als Handelsware. Achte dort beim Kauf auf Maße und Pinbelegung. Wo ich einen Link angebe, ist das genau das Teil, das ich verbaut habe. Händlerlinks ändern sich aber, und unter derselben Nummer kann irgendwann etwas anderes kommen.
 
 ### Bauteile auf den Platinen
 
@@ -44,13 +44,13 @@ Die wichtigen Teile mit Bestellnummer:
 | ESP32-C6-SuperMini | Ich nutze das Board von MakerGO. Es gibt Varianten, prüf die Pinbelegung gegen den Footprint. |
 | BTS7960-Motortreibermodul | das übliche Modul mit Schraubklemmen und 2×4-Stiftleiste |
 | Servo Multiplex MS-12022 MG DIGI | dazu ein gedruckter Halter für deinen Chassis-Typ |
-| DFPlayer Mini + microSD-Karte | Lautsprecher passend zum Platz im Auto |
+| DFPlayer Mini + microSD-Karte + Lautsprecher | [meine Lautsprecher](https://www.amazon.de/dp/B0CMQCQQV4) |
 | LSM6DS3-Breakout | 7-polige Variante |
-| 4-fach DIP-Schalter | Figurenwahl |
+| 4-fach DIP-Schalter | Figurenwahl, [meine](https://www.amazon.de/dp/B0DP8MK9TB) |
 | 10× WS2812B | in Kopf und Körper der Figur |
 | 3× IR-LED 940 nm | Typ noch offen, siehe [[Strecke und IR-System|Strecke-und-IR-System]] |
 | 2× 18650 + Halter | ich nutze Murata VTC6 (3120 mAh), Halter mit gedrucktem Adapter im Akkufach |
-| Schiebeschalter 2P3T, 8 Pins | wie in der Fernbedienung |
+| Schiebeschalter 2P3T, 8 Pins | [meine](https://www.amazon.de/dp/B01N6U155N), dieselben wie in der Fernbedienung |
 | 8-poliges Flachbandkabel mit IDC-Steckern | Kart-Board ↔ Schalter-Platinchen |
 
 **Fernbedienung:**
@@ -61,13 +61,13 @@ Die wichtigen Teile mit Bestellnummer:
 | ADS1115-Breakout | Modul mit eigenen I²C-Pull-ups, Adresse 0x48 |
 | Display 1,9" IPS 170 × 320, ST7789, SPI | ohne eigenen Spannungsregler, läuft an 3,3 V |
 | 2× PS2-Analogstick-Modul | |
-| 2× ERM-Vibrationsmotor 28 × 12 mm, 3–6 V | |
+| 2× ERM-Vibrationsmotor 28 × 12 mm, 3–6 V | [meine](https://www.amazon.de/dp/B085G37426) |
 | 4× Taster 12 × 12 mm, THT | für die Tasterplatine |
-| Schiebeschalter 2P3T, 8 Pins | aus / Game / Direct |
+| Schiebeschalter 2P3T, 8 Pins | aus / Game / Direct, [meine](https://www.amazon.de/dp/B01N6U155N) |
 | 1× 18650 + Halter | |
 | JST-XH-Kabel | Sticks (5-polig), Display (8-polig), Tasterplatine (5-polig) |
 
-**Kabel:** Für Akku- und Motorleitungen im ganzen Projekt **20 AWG**, und zwar **feindrähtige Silikonlitze**, wie sie im RC-Bereich üblich ist. Steifer PVC-Draht drückt auf 3 cm den Akkuhalter weg. Kleine Abgänge wie LEDs, Lautsprecher und Licht kommen in Stiftleisten-Bohrungen.
+**Kabel:** Für Akku- und Motorleitungen im ganzen Projekt **20 AWG**, und zwar **feindrähtige Silikonlitze**, wie sie im RC-Bereich üblich ist ([meine](https://www.amazon.de/dp/B0DGV5ZM25)). Steifer PVC-Draht drückt auf 3 cm den Akkuhalter weg. Kleine Abgänge wie LEDs, Lautsprecher und Licht kommen in Stiftleisten-Bohrungen.
 
 ## Platinen bestellen
 
