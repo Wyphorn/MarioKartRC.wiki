@@ -53,7 +53,7 @@ flowchart LR
     Auto -. "IR-Kennung" .-> Strecke
 ```
 
-Jedes Auto sendet von unten eine Infrarot-Kennung. Fährt es über ein Tor oder eine Bodenplatte, weiß der Pi, wer wo war: Rundenzeit, Zwischenzeit oder Itembox. Mehr dazu unter „Strecke und IR-System“ *(folgt)*.
+Jedes Auto sendet von unten eine Infrarot-Kennung. Fährt es über ein Tor oder eine Bodenplatte, weiß der Pi, wer wo war: Rundenzeit, Zwischenzeit oder Itembox. Mehr dazu unter [[Strecke und IR-System|Strecke-und-IR-System]].
 
 **Geplant:** Vier ESP32-S3 hängen per USB am Pi. Drei funken auf den Kanälen 1, 6 und 11, die sich nicht überlappen, und teilen sich die bis zu acht Autos. Der vierte steht als Ersatz bereit: Fällt eine Brücke aus, übernimmt er ihren Kanal und ihre Adresse, und die Autos merken nichts davon.
 

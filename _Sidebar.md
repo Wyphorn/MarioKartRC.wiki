@@ -15,7 +15,7 @@
 - [[Firmware Kart|Firmware-Kart]]
 
 **Strecke**
-- Strecke und IR-System *(folgt)*
+- [[Strecke und IR-System|Strecke-und-IR-System]]
 
 **Sonstiges**
 - [[Pannen und Lehren|Pannen-und-Lehren]]
