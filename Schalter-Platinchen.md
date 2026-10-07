@@ -1,6 +1,6 @@
 ![Schalter-Platinchen](https://raw.githubusercontent.com/Wyphorn/MarioKartRC/main/docs/images/switch/3d_iso.jpg)
 
-Das Schalter-Platinchen (im KiCad-Projekt „Mario Kart PCB Switch“, 56 × 50 mm) sitzt im Auto auf der Motorseite neben dem BTS7960. Hier kommt der Akku an, und von hier aus wird verteilt. Es hat vier Aufgaben:
+Das Schalter-Platinchen (im KiCad-Projekt „Mario Kart PCB Switch“, 56 × 50 mm) sitzt im Auto auf der Motorseite unter dem BTS7960. Hier kommt der Akku an, und von hier aus wird verteilt. Es hat vier Aufgaben:
 
 1. **Verpolschutz:** verkehrt eingelegte Zellen dürfen nichts kaputt machen.
 2. **Hauptschalter:** aus heißt wirklich aus.
