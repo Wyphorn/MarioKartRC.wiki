@@ -6,11 +6,11 @@ Diese Seite beschreibt **Version 2** (bestellt im Oktober 2026). Was an Version 
 
 ## Das Auto
 
-Basis sind **Carrera-RC-Autos von 2013**. Ich habe elf Stück, das System ist für acht gleichzeitig ausgelegt. Von Carrera bleiben Karosserie, Fahrwerk, Antriebsmotor und Getriebe.
+Basis sind **Carrera-RC-Autos von 2013**. Das System ist für acht Autos gleichzeitig ausgelegt. Von Carrera bleiben Karosserie, Fahrwerk, Antriebsmotor und Getriebe.
 
 - **Antriebsmotor:** Bürstenmotor im 380er-Format, 7,4 V, rund 0,9 Ω. Blockiert er, zieht er etwa 8 A. Ersatz findest du unter „380 brushed motor 2mm shaft 7.4V“.
 - **Lenkung:** Carrera hat zwei verschiedene Lenkungen verbaut, einen Motor, der einfach gegen einen Anschlag dreht, und eine mit Analogsignal. Beide ersetze ich durch einen echten Servo, den **Multiplex MS-12022 MG DIGI** (Metallgetriebe, digital). Für jeden Chassis-Typ gibt es einen eigenen gedruckten Halter aus PETG.
-- **Akku:** 2× 18650 in Reihe (7,4 V nominal) im originalen Akkufach, mit einem kleinen gedruckten Adapter. Geladen wird außerhalb des Autos.
+- **Akku:** 2× 18650 in Reihe (7,4 V nominal) im originalen Akkufach, mit einem kleinen gedruckten Adapter. Geladen wird außerhalb des Autos, bei mir mit einem SkyRC MC3000.
 
 ## Die Bauteile
 
