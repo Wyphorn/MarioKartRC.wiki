@@ -42,7 +42,7 @@ In jedem Figurenordner liegen fünf Dateien (`001.mp3` bis `005.mp3`). Welche da
 - **Fröhlich** spielt bei Blau. Die erste fröhliche Datei ist zugleich der Erkennungssound, wenn du die Figur umstellst.
 - **Traurig** spielt, wenn der Akku leer ist.
 
-Welche Dateien du brauchst und woher sie kommen, steht unter „Nachbauen“ *(folgt)*.
+Welche Dateien du brauchst und woher sie kommen, steht unter [[Nachbauen]].
 
 **Figur wechseln:** Stellst du den DIP-Schalter um, während das Auto noch nicht verbunden ist, spielt es nach einer Sekunde zur Kontrolle den Erkennungssound der neuen Figur. Die Sekunde Wartezeit sorgt dafür, dass beim Umlegen mehrerer Schalter nicht jede Zwischenstellung zu hören ist.
 

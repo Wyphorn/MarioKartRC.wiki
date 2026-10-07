@@ -61,7 +61,7 @@ Bei einem Zusammenstoß brummt die Fernbedienung.
 
 ## Sound
 
-Der **DFPlayer Mini** spielt MP3- und WAV-Dateien von einer microSD-Karte und treibt den Lautsprecher direkt. Er hängt per UART am C6, in der Empfangsleitung mit 1 kΩ in Reihe. Auf der Karte hat jede Figur einen eigenen Ordner. Welche Dateien wohin gehören, steht unter „Nachbauen“ *(folgt)*.
+Der **DFPlayer Mini** spielt MP3- und WAV-Dateien von einer microSD-Karte und treibt den Lautsprecher direkt. Er hängt per UART am C6, in der Empfangsleitung mit 1 kΩ in Reihe. Auf der Karte hat jede Figur einen eigenen Ordner. Welche Dateien wohin gehören, steht unter [[Nachbauen]].
 
 ## Licht und Figur
 
