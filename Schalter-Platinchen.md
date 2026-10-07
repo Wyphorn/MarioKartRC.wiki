@@ -35,7 +35,7 @@ Im Auto fließt aber viel mehr Strom: 8 A, wenn der Motor blockiert, dazu die 5-
 | Einschaltwiderstand | max. 13 mΩ bei 10 V, 17 mΩ bei 6 V |
 | Dauerstrom | 12 A (25 °C) |
 
-Bei 3 A Fahrstrom setzt jeder FET etwa 0,15 W in Wärme um, bei blockiertem Motor kurz etwa 1 W. Damit die Wärme wegkommt, haben Drain und Source große Kupferflächen auf beiden Seiten mit vielen Vias.
+Bei 3 A Fahrstrom setzt jeder FET etwa 0,15 W in Wärme um, bei blockiertem Motor etwa 1 W. Die Wärme geht beim SOIC-8 vor allem über die Drain-Pins ab, die an Kupferflächen auf der Oberseite hängen. Für den Fahrbetrieb reicht das locker. Hängt das Auto aber lange mit Vollgas an einer Wand, wird es warm. Beim nächsten Layout würde ich die Flächen unter den FETs zusätzlich auf der Unterseite anlegen und mit Vias verbinden. Das halbiert den Wärmewiderstand ungefähr.
 
 Eine einfache Diode statt der FETs wäre keine Option gewesen: Bei 8 A und 0,5 V Spannungsabfall wären das 4 W.
 
