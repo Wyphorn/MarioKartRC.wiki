@@ -1,0 +1,1 @@
+Fan-Projekt ohne Bezug zu Nintendo · Lizenz [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de) · entstanden mit KI-Unterstützung (Claude) · [Repository](https://github.com/Wyphorn/MarioKartRC)
