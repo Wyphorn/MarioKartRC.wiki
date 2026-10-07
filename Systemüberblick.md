@@ -20,7 +20,7 @@ ESP-NOW ist ein Funkprotokoll von Espressif. Die Chips schicken sich kurze Paket
 - Die Fernbedienung schickt ihre Stickwerte mit **50 Hz**, also alle 20 ms.
 - Das Auto antwortet mit einem Rückmeldepaket: Akkustand, Lenk-Trimmung und Rumble-Befehl bei einem Zusammenstoß.
 - **Sicherheit:** Kommen 200 ms lang keine Steuerpakete an, bleibt das Auto stehen. Ein Funkabriss führt also nie zu einem Auto, das mit Vollgas weiterfährt.
-- **Reichweite:** Mit der ersten Fernbedienung waren es rund 50 m, bevor die Verbindung ab und zu abriss. Die zweite Version hat die Antenne vorne und eine kupferfreie Zone darum.
+- **Reichweite:** Mit der ersten Fernbedienung waren es auf der Straße mit Sichtkontakt zum Auto rund 50 m, bevor die Verbindung ab und zu abriss. Die zweite Version hat die Antenne vorne und eine kupferfreie Zone darum.
 
 ## Zwei Spielarten
 
