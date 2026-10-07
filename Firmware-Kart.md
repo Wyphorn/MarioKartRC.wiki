@@ -39,7 +39,7 @@ Der DFPlayer spielt Dateien von der microSD-Karte. Jede Figur hat einen eigenen 
 ```
 
 In jedem Figurenordner liegen fünf Dateien (`001.mp3` bis `005.mp3`). Welche davon fröhlich und welche traurig klingen, steht in den Tabellen `kJoy_…` und `kSad_…` ganz oben in `car-firmware/src/main.cpp`:
-- **Fröhlich** spielt bei Blau. Die erste fröhliche Datei ist zugleich der Erkennungssound beim Einschalten.
+- **Fröhlich** spielt bei Blau. Die erste fröhliche Datei ist zugleich der Erkennungssound, wenn du die Figur umstellst.
 - **Traurig** spielt, wenn der Akku leer ist.
 
 Welche Dateien du brauchst und woher sie kommen, steht unter „Nachbauen“ *(folgt)*.
@@ -94,7 +94,7 @@ Das Auto steckt im Chassis und hat keine Tasten. Deshalb startet die Fernbedienu
 
 **Einrichtung:**
 - **WLAN-Zugangsdaten:** Kopiere `shared/mk_secrets.example.h` nach `shared/mk_secrets.h` und trag dort SSID und Passwort ein. Die Datei ist bewusst nicht im Repo. Ohne sie baut die Firmware trotzdem, lehnt Updates dann aber ab.
-- **Firewall am PC:** Das Auto holt die Firmware per TCP auf **Port 3233** ab. Gib den Port einmal frei, zum Beispiel mit ufw: `sudo ufw allow proto tcp from 192.168.178.0/24 to any port 3233`
+- **Firewall am PC:** Das Auto holt die Firmware per TCP auf **Port 3233** ab. Gib den Port einmal frei, zum Beispiel mit ufw: `sudo ufw allow proto tcp from <dein-heimnetz>/24 to any port 3233`, also zum Beispiel `192.168.1.0/24`
 - **Erstes Flashen:** Die OTA-fähige Firmware muss einmal per USB aufs Auto.
 
 Später soll der Raspberry Pi der Basisstation das WLAN „Mario Kart“ selbst aufspannen.
