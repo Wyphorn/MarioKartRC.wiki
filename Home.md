@@ -31,6 +31,6 @@ Von KiCad hatte ich zu Beginn **keine Ahnung**. Der allererste Schaltplan wurde 
 
 ## Nachbauen
 
-Du sollst das nachbauen können. Deshalb hat jedes Bauteil eine feste Bestellnummer und ein Datenblatt, und alles lässt sich von Hand löten. No-Name-Module gibt es nicht. Schaltpläne, Platinen, Gerber-Dateien und Firmware findest du im [Repository](https://github.com/Wyphorn/MarioKartRC).
+Du sollst das nachbauen können. Deshalb nehme ich, wo immer möglich, Bauteile mit fester Bestellnummer und Datenblatt, und alles lässt sich von Hand löten. Ganz ohne geht es nicht: Fertige Module wie das ESP32-Board, das Display oder der Motortreiber, dazu Kleinteile wie Schiebeschalter und Akkukontakte, gibt es nur als Handelsware ohne Herstellernummer. Schaltpläne, Platinen, Gerber-Dateien und Firmware findest du im [Repository](https://github.com/Wyphorn/MarioKartRC).
 
 **Lizenz:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de). Du darfst alles nachbauen, verändern und weitergeben, gerne sogar. Nur Geld verdienen darfst du damit nicht.

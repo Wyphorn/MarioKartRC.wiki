@@ -19,7 +19,7 @@ Diese Seite beschreibt **Version 2** (bestellt im Oktober 2026). Was an Version 
 | Schalter | Schiebeschalter 2P3T | aus, Game Mode, Direct Mode |
 | Akku | 1× 18650, ungeschützt, extern geladen (bei mir SkyRC MC3000) | eine Zellsorte für Auto und Fernbedienung |
 
-Alle Bauteile haben eine feste Bestellnummer und sind von Hand lötbar: 0805, SOT-23, SOT-223, SMA, keine QFN-Gehäuse. Das C6-Modul und der ADS1115 werden über Stiftleisten aufgesteckt.
+Die Bauteile auf der Platine haben, wo immer möglich, eine feste Bestellnummer und sind alle von Hand lötbar: 0805, SOT-23, SOT-223, SMA, keine QFN-Gehäuse. Module wie C6-Board, ADS1115-Breakout, Display und Sticks sowie Schiebeschalter und Akkuhalter gibt es nur als Handelsware. Das C6-Modul und der ADS1115 werden über Stiftleisten aufgesteckt.
 
 ## Stromversorgung
 
