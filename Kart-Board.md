@@ -68,7 +68,7 @@ Der **DFPlayer Mini** spielt MP3- und WAV-Dateien von einer microSD-Karte und tr
 - **Front weiß und Heck rot** schaltet ein gemeinsamer Transistor. Das Licht ist dimmbar: Beim Stern pulsiert es im Takt der Musik.
 - Das **Rückfahrlicht** geht automatisch an, wenn du rückwärts fährst.
 - **IR-LEDs:** Drei LEDs auf der Unterseite senden später die Kennung des Autos an die Strecke. Treiber und Stecker sind auf dem Board, den LED-Typ suche ich noch aus.
-- **WS2812B-Kette:** Die erste LED ist die Status-LED, dahinter folgen die zehn LEDs in Kopf und Körper der Figur. Die Datenleitung geht mit 330 Ω in Reihe über das Flachbandkabel zum [[Schalter-Platinchen]], wo die Kette beginnt.
+- **WS2812B-Kette:** Die erste LED ist die Status-LED, dahinter folgen die zehn LEDs der Figur: drei als kleiner Ring im Kopf, sieben im Körper. Die Datenleitung geht mit 330 Ω in Reihe über das Flachbandkabel zum [[Schalter-Platinchen]], wo die Kette beginnt.
 
 Alle drei Lichtausgänge schalten über einen MMBT2222A mit 1 kΩ an der Basis und 10 kΩ nach GND. So sind sie beim Einschalten sicher aus.
 
