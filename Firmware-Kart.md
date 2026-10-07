@@ -38,7 +38,7 @@ Der DFPlayer spielt Dateien von der microSD-Karte. Jede Figur hat einen eigenen 
 /09/  Spiel-Sounds (Stern, Banane, …)
 ```
 
-In jedem Figurenordner liegen fünf Dateien (`001.mp3` bis `005.mp3`). Welche davon fröhlich und welche traurig klingen, steht in den Tabellen `kJoy_…` und `kSad_…` ganz oben in `car-firmware/src/main.cpp`:
+In jedem Figurenordner liegen beliebig viele Dateien, nummeriert ab `001.mp3`. Welche davon fröhlich und welche traurig klingen, steht in den Tabellen `kJoy_…` und `kSad_…` ganz oben in `car-firmware/src/main.cpp`:
 - **Fröhlich** spielt bei Blau. Die erste fröhliche Datei ist zugleich der Erkennungssound, wenn du die Figur umstellst.
 - **Traurig** spielt, wenn der Akku leer ist.
 
