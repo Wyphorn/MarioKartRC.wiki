@@ -40,13 +40,26 @@ flowchart LR
 
 ### Game Mode: das eigentliche Spiel *(Planung)*
 
-Hier läuft alles über die Basisstation. Sie sitzt als Mittelsmann zwischen Fernbedienung und Auto und kann die Steuerbefehle unterwegs verändern. Daraus werden die Items. Vorgesehen sind drei Stellschrauben:
+Hier läuft alles über die Basisstation. Sie sitzt als Mittelsmann zwischen Fernbedienung und Auto und kann die Steuerbefehle unterwegs verändern: Lenkung vertauschen, Gas geben oder wegnehmen, die Höchstgeschwindigkeit begrenzen. Daraus werden die Items. Auto und Fernbedienung sehen dabei nur normale Steuerpakete, ihre Firmware muss davon nichts wissen.
 
-- **Lenkung vertauschen**, zum Beispiel nach einer Bananenschale
-- **mehr oder weniger Gas**, als Bonus oder Strafe
-- **Höchstgeschwindigkeit begrenzen**
+#### Items
 
-Welche Items es genau gibt, steht noch nicht fest.
+Im Spiel fahren alle Autos normalerweise mit **80 % der Höchstgeschwindigkeit**. So bleibt Luft nach oben für die Items, die schneller machen. Diese Items stehen auf meinem Plan:
+
+| Item | Wirkung |
+|---|---|
+| **Pilz** | 3 s Vollgas |
+| **Turbo-Pilz** | 10 s Vollgas |
+| **Stern** | 15 s lang 100 % Geschwindigkeit. Wen du rammst, der bleibt stehen und kann nur langsam wieder anfahren. |
+| **Roter Panzer** | Trifft den Spieler vor dir mit 90 % Wahrscheinlichkeit und bremst ihn kurz ab. |
+| **Drei rote Panzer** | Wie der rote Panzer, nur dreimal. Wie viele du noch hast, zeigt dir ein Bild auf der Fernbedienung. |
+| **Grüner Panzer** | Die Basis zählt mit, wie viele grüne Panzer im Spiel sind. Alle 10 s wird mit 2 % Wahrscheinlichkeit pro Panzer ein Spieler gebremst, dann ist der Panzer verbraucht. |
+| **Banane** | Liegt hinter dir. Der nächste Spieler hinter dir bekommt mit 5 % Wahrscheinlichkeit eine vertauschte Lenkung. Hat er Glück, ist der nächste dran. Erwischt es keinen, ist die Banane weg. |
+| **Blauer Panzer** | Trifft nach 10 s, wer dann vorne liegt. Wer gerade Erster ist, sieht die Warnung auf seiner Fernbedienung und kann versuchen, sich zurückfallen zu lassen. Wer nach 10 s Erster ist, bleibt stehen. |
+| **Blitz** | Alle außer dir fahren 10 s lang mit 30 % Leistung. |
+| **Blooper** | Die Lenkung schlägt nicht mehr voll ein, nur noch große Kurven sind möglich. |
+
+Wie im Original bekommt nicht jeder jedes Item: **Was du aus einer Itembox ziehst, hängt von deiner Platzierung ab.**
 
 Firmware von Auto und Fernbedienung bleibt dabei unverändert, weil beide nur normale Steuerpakete sehen.
 
@@ -65,7 +78,7 @@ Jedes Auto sendet von unten eine Infrarot-Kennung. Fährt es über ein Tor oder 
 
 **Geplant:** Vier ESP32-S3 hängen per USB am Pi. Drei funken auf den Kanälen 1, 6 und 11, die sich nicht überlappen, und teilen sich die bis zu acht Autos. Der vierte steht als Ersatz bereit: Fällt eine Brücke aus, übernimmt er ihren Kanal und ihre Adresse, und die Autos merken nichts davon.
 
-Als zweite Spielidee steht der Modus **„Jäger“** im Protokoll. Ein Auto ist Jäger, und wen es rammt, der wird neuer Jäger. Wer am Ende insgesamt am kürzesten Jäger war, gewinnt. Wen der Jäger getroffen hat, erkennen die Autos selbst: Beim Zusammenstoß sendet das gerammte Auto kurz ein Bluetooth-Signal, und der Jäger nimmt das stärkste.
+Als zweite Spielart steht **„Hunter“** auf meinem Plan. Ein Auto ist Hunter, und wen es rammt, der wird neuer Hunter. Wer am Ende insgesamt am kürzesten Hunter war, gewinnt. Wen der Hunter getroffen hat, erkennen die Autos selbst: Beim Zusammenstoß sendet das gerammte Auto kurz ein Bluetooth-Signal, und der Hunter nimmt das stärkste.
 
 ## Wie Fernbedienung und Auto zueinander finden
 
@@ -87,7 +100,7 @@ Alle Pakete sind in [`shared/mk_protocol.h`](https://github.com/Wyphorn/MarioKar
 | Fahren | `CONTROL`, `FEEDBACK` | Gas, Lenkung, Tasten, Höchstgeschwindigkeit und zurück Akku, Trim, Rumble, Position, Runde, Item |
 | Einstellen | `CONFIG`, `SERVO_CAL` | Lenk-Trimmung (live oder speichern), Lenkanschläge kalibrieren |
 | Verbindung | `BEACON`, `ASSIGN`, `CHANNEL_SWITCH`, `MAPPING` | Koppeln, Kanal wechseln, Spieler zuordnen |
-| Spiel | `IR_CONFIG`, `HUNTER_*` | IR-Kennung einschalten, Jäger-Modus |
+| Spiel | `IR_CONFIG`, `HUNTER_*` | IR-Kennung einschalten, Hunter-Modus |
 | Wartung | `OTA_REQUEST`, `OTA_STATUS` | Auto in den Update-Modus schicken |
 
 ## Bilder
