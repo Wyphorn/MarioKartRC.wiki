@@ -1,6 +1,6 @@
 # Mario Kart RC
 
-**Mario Kart im Garten:** Bis zu acht ferngesteuerte Autos fahren mit rund 30 km/h draußen gegeneinander, so wie im Spiel. Items, Zusammenstöße und Runden erkennt das System selbst. Jedes Auto hat eine Figur mit Licht und Sound, und auf der Fernbedienung brummt es, wenn man getroffen wird.
+**Mario Kart auf der Straße:** Bis zu acht ferngesteuerte Autos fahren mit rund 30 km/h draußen gegeneinander, so wie im Spiel. Items, Zusammenstöße und Runden erkennt das System selbst. Jedes Auto hat eine Figur mit Licht und Sound, und auf der Fernbedienung brummt es, wenn du getroffen wirst.
 
 > **Fan-Projekt.** Das hier ist ein privates, nicht-kommerzielles Bastelprojekt. Es hat nichts mit Nintendo zu tun und will auch nicht so wirken. „Mario Kart“ und alle Figuren sind Marken von Nintendo.
 
@@ -8,7 +8,7 @@
 
 - **Autos:** umgebaute Carrera-RC-Autos (Baujahr 2013) mit neuer Elektronik: ESP32-C6, Motortreiber, Lenkservo, Beschleunigungssensor für Zusammenstöße, Soundmodul, LEDs in der Figur.
 - **Fernbedienung:** komplett selbst gebaut. Zwei Analogsticks, Display, Rumble, eine 18650-Zelle.
-- **Funk:** ESP-NOW. Das ist schnell, kommt ohne WLAN-Router aus und hat genug Reichweite für den Garten.
+- **Funk:** ESP-NOW. Das ist schnell, kommt ohne WLAN-Router aus und hat genug Reichweite für eine Strecke auf der Straße.
 - **Strecke** *(in Planung)*: Tore und Bodenplatten mit Infrarot-Empfängern erkennen, welches Auto vorbeifährt. Ein Raspberry Pi verteilt Items und zählt die Runden.
 
 Es gibt zwei Spielarten. Im **Direct Mode** steuert die Fernbedienung ihr Auto direkt, ohne weitere Technik. Im **Game Mode** läuft alles über die Basisstation, die die Spielregeln durchsetzt.
