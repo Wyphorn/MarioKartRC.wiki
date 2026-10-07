@@ -158,6 +158,7 @@ Dieses Projekt entsteht zusammen mit Claude. Das hat enorm geholfen: Datenblätt
 - **Eine IR-LED, die es nicht gibt:** In einer frühen Recherche wurde eine „TSAL6200 mit 40°“ empfohlen. Die gibt es mit diesem Abstrahlwinkel nicht.
 - **„Ratiometrisch“:** Die Sticks sollten „ratiometrisch zum ADS1115“ messen. Stimmt nicht, der ADS1115 misst gegen eine interne Referenz. Die Folge war die 3,4-V-Abschaltgrenze, siehe [[Fernbedienung]].
 - **Falsche Pin-Notizen:** etwa, dass GPIO15 das Boot-Log abschaltet. Das stimmt nicht, GPIO15 wählt die JTAG-Quelle.
+- **Ein Tippfehler:** Mitten in einer Erklärung zu Kondensatoren stand plötzlich „trtry“. Auf meine Nachfrage kam ganz entspannt: Tippfehler, gemeint war „trotzdem“. Eine KI, die sich vertippt. Seitdem habe ich den leisen Verdacht, dass irgendwo doch jemand sehr, sehr schnell tippt.
 - **Beim Schreiben dieses Wikis:** Ein Satz behauptete, die Kühlflächen der MOSFETs lägen beidseitig mit vielen Vias. Das stand in der Planung, nicht im Layout. Ich habe nachgefragt, und es wurde korrigiert.
 
 **Was ich mitnehme:** Die KI ist ein schneller und geduldiger Sparringspartner. Entscheiden müssen aber **Datenblatt und Messung**. Jeder Wert, der in die Hardware geht, wird gegen das Datenblatt geprüft.
