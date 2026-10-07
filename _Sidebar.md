@@ -7,8 +7,8 @@
 **Hardware**
 - [[Fernbedienung]]
 - [[Tasterplatine]]
-- Kart-Board *(folgt)*
-- Schalter-Platinchen *(folgt)*
+- [[Kart-Board]]
+- [[Schalter-Platinchen]]
 
 **Software**
 - Firmware Fernbedienung *(folgt)*
