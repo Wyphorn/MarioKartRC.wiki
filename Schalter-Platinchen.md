@@ -54,7 +54,7 @@ Zwei Dinge musst du beim Nachbau wissen:
 
 ## Status-LED und Figur
 
-Die Status-LED (WS2812B) sitzt hier und nicht auf dem [[Kart-Board]], weil sie hier im eingebauten Zustand zu sehen ist. Ihre Daten kommen über das Flachbandkabel vom Kart-Board. Hinter ihr geht die Kette über einen 3-poligen Anschluss weiter zu den zehn LEDs im Kopf der Figur. Die Figur zieht bis zu 0,6 A. Deshalb hat das Flachbandkabel zwei GND-Adern.
+Die Status-LED (WS2812B) sitzt hier und nicht auf dem [[Kart-Board]], weil sie hier im eingebauten Zustand zu sehen ist. Ihre Daten kommen über das Flachbandkabel vom Kart-Board. Hinter ihr geht die Kette über einen 3-poligen Anschluss weiter zu den zehn LEDs in Kopf und Körper der Figur. Die Figur zieht bis zu 0,6 A. Deshalb hat das Flachbandkabel zwei GND-Adern.
 
 ## Anschlüsse
 

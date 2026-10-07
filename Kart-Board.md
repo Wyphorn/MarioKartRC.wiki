@@ -21,7 +21,7 @@ Basis sind **Carrera-RC-Autos von 2013**. Das System ist für acht Autos gleichz
 | Motortreiber | BTS7960-Modul (extern, über Flachbandkabel) | 43 A Spitze. Ein DRV8833 mit 1,5 A wäre bei 8 A Blockierstrom sofort tot. |
 | Lagesensor | LSM6DS3 als Breakout, I²C | erkennt Zusammenstöße |
 | Sound | DFPlayer Mini mit microSD, Lautsprecher | Sounds je Figur |
-| Figur und Status | 11× WS2812B in einer Kette | Status-LED plus 10 LEDs im Kopf der Figur |
+| Figur und Status | 11× WS2812B in einer Kette | Status-LED plus 10 LEDs in Kopf und Körper der Figur |
 | Licht | 3× MMBT2222A als Schalter | Front und Heck, Rückfahrlicht, IR-LEDs |
 | Figurenwahl | 4-fach DIP-Schalter mit Widerständen | Welche Figur fährt in diesem Auto? |
 
@@ -68,7 +68,7 @@ Der **DFPlayer Mini** spielt MP3- und WAV-Dateien von einer microSD-Karte und tr
 - **Front weiß und Heck rot** schaltet ein gemeinsamer Transistor. Das Licht ist dimmbar: Beim Stern pulsiert es im Takt der Musik.
 - Das **Rückfahrlicht** geht automatisch an, wenn du rückwärts fährst.
 - **IR-LEDs:** Drei LEDs auf der Unterseite senden später die Kennung des Autos an die Strecke. Treiber und Stecker sind auf dem Board, den LED-Typ suche ich noch aus.
-- **WS2812B-Kette:** Die erste LED ist die Status-LED, dahinter folgen die zehn LEDs im Kopf der Figur. Die Datenleitung geht mit 330 Ω in Reihe über das Flachbandkabel zum [[Schalter-Platinchen]], wo die Kette beginnt.
+- **WS2812B-Kette:** Die erste LED ist die Status-LED, dahinter folgen die zehn LEDs in Kopf und Körper der Figur. Die Datenleitung geht mit 330 Ω in Reihe über das Flachbandkabel zum [[Schalter-Platinchen]], wo die Kette beginnt.
 
 Alle drei Lichtausgänge schalten über einen MMBT2222A mit 1 kΩ an der Basis und 10 kΩ nach GND. So sind sie beim Einschalten sicher aus.
 
