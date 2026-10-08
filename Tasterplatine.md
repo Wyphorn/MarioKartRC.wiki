@@ -23,6 +23,20 @@ Für die Taster gab es keinen passenden KiCad-Footprint. Ich habe ihn nach der H
 
 Im Menü der Fernbedienung bestätigst du mit Grün und gehst mit Rot zurück. Was die Tasten im Game Mode tun, ist noch offen. Mehr dazu unter [[Firmware Fernbedienung|Firmware-Fernbedienung]] und [[Spielmodi]].
 
+## Teileliste
+
+Alle Bauteile auf dieser Platine, direkt aus dem Schaltplan. Dieselbe Liste gibt es als [CSV-Datei](https://github.com/Wyphorn/MarioKartRC/blob/main/docs/bom/buttons.csv). Module, Kabel und alles, was außerhalb der Platine sitzt, stehen mit Bezugsquellen unter [[Nachbauen]].
+
+Widerstände und Kondensatoren sind Standardware. Die Bauform 0805 bzw. 1206 und der Wert reichen zum Bestellen. Größere Keramikkondensatoren (10 µF, 22 µF) möglichst als X7R mit mindestens 16 V.
+
+| Referenz | Funktion | Wert | Bauform | Anzahl | Bestellnummer / Hinweis |
+|---|---|---|---|---|---|
+| SW1 | Taste Rot | – | Taster 12 × 12 mm, THT | 1 | siehe [[Nachbauen]] |
+| SW2 | Taste Gelb | – | Taster 12 × 12 mm, THT | 1 | siehe [[Nachbauen]] |
+| SW3 | Taste Blau | – | Taster 12 × 12 mm, THT | 1 | siehe [[Nachbauen]] |
+| SW4 | Taste Grün | – | Taster 12 × 12 mm, THT | 1 | siehe [[Nachbauen]] |
+| J1 | Kabel zur Fernbedienung | – | JST-XH 5-polig, liegend | 1 |  |
+
 ## Dateien
 
 - Schaltplan: [SVG](https://raw.githubusercontent.com/Wyphorn/MarioKartRC/main/docs/images/buttons/schematic.svg) · [PDF](https://github.com/Wyphorn/MarioKartRC/raw/main/docs/images/buttons/schematic.pdf)

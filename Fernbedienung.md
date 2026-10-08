@@ -121,6 +121,45 @@ Das ST7789-Display hängt am SPI-Bus. In beiden schnellen Leitungen (Takt und Da
 
 Welche Taste welche Farbe hat und welche Stickachse wohin zeigt, prüfe ich am fertigen Gerät. Das hängt auch an der Verkabelung zur Tasterplatine.
 
+## Teileliste
+
+Alle Bauteile auf dieser Platine, direkt aus dem Schaltplan. Dieselbe Liste gibt es als [CSV-Datei](https://github.com/Wyphorn/MarioKartRC/blob/main/docs/bom/controller.csv). Module, Kabel und alles, was außerhalb der Platine sitzt, stehen mit Bezugsquellen unter [[Nachbauen]].
+
+Widerstände und Kondensatoren sind Standardware. Die Bauform 0805 bzw. 1206 und der Wert reichen zum Bestellen. Größere Keramikkondensatoren (10 µF, 22 µF) möglichst als X7R mit mindestens 16 V.
+
+| Referenz | Funktion | Wert | Bauform | Anzahl | Bestellnummer / Hinweis |
+|---|---|---|---|---|---|
+| U2 | Mikrocontroller | ESP32-C6-SUPERMINI | Modul, 2 × Stiftleiste 1×10 | 1 | Modul, siehe [[Nachbauen]] |
+| U3 | 3,3-V-LDO | MCP1826T-3302E/DC | SOT-223-5 | 1 | MCP1826T-3302E/DC (Microchip) |
+| C1 | Eingang LDO | 4,7 µF | 0805 | 1 |  |
+| C2 | Ausgang LDO | 1 µF | 0805 | 1 |  |
+| C5, C6, C8, C10 | Stütze 3,3-V-Schiene | 100 nF | 0805 | 4 |  |
+| C7, C9, C15 | Stütze 3,3-V-Schiene | 10 µF | 1206 | 3 | X7R |
+| Q1, Q3 | Verpolschutz und Hauptschalter (gegeneinander) | DMG2301L | SOT-23 | 2 | DMG2301L-7 (Diodes) |
+| R1 | Gate-Widerstand Q1/Q3 | 100k | 0805 | 1 |  |
+| SW2 | Ein/Aus und Modus (Game/Direct) | 2P3T | Schiebeschalter 2P3T, 8 Pins | 1 |  |
+| R4, R5 | Spannungsteiler Akku-Messung | 100k | 0805 | 2 |  |
+| C4 | Filter Akku-Messung | 100 nF | 0805 | 1 |  |
+| J8 | ADS1115-Breakout (Steckplatz) | – | Stiftleiste 1×10, RM 2,54 | 1 | Modul, siehe [[Nachbauen]] |
+| R8, R9, R10, R11, R12, R13, R14, R15 | Mittenteiler an den vier ADS-Eingängen (je 2) | 1M | 0805 | 8 |  |
+| C11, C12, C13, C14 | Filter an den vier ADS-Eingängen | 100 nF | 0805 | 4 |  |
+| J2 | linker Stick | – | JST-XH 5-polig, liegend | 1 |  |
+| J3 | rechter Stick | – | JST-XH 5-polig, liegend | 1 |  |
+| J4 | Display | – | JST-XH 8-polig, liegend | 1 |  |
+| R16, R17 | Serienwiderstände SPI-Takt und -Daten | 33 | 0805 | 2 |  |
+| J1 | Tasterplatine | – | Stiftleiste 1×05, RM 2,54 | 1 |  |
+| R18, R19, R20, R21 | Pull-ups der vier Tasten | 10k | 0805 | 4 |  |
+| D1 | Status-LED | WS2812B | PLCC-4, 5 × 5 mm | 1 |  |
+| R6 | Serienwiderstand LED-Daten | 330 | 0805 | 1 |  |
+| J9 | Ausgang LED-Kette (weitere WS2812B) | – | Stiftleiste 1×03, RM 2,54 | 1 |  |
+| Q2 | Schalter Rumble-Motoren | MMBT2222A | SOT-23 | 1 |  |
+| R3 | Basiswiderstand Q2 | 1k | 0805 | 1 |  |
+| R7 | Basis-Pulldown Q2 | 10k | 0805 | 1 |  |
+| D2 | Freilaufdiode Rumble | SS14 | SMA | 1 |  |
+| C3 | Puffer für den Rumble-Anlaufstrom | 220 µF | Elko SMD Ø6,3 × 5,4 mm | 1 | Markentyp, ≥ 10 V |
+| J6, J7 | Rumble-Motoren | – | Stiftleiste 1×02, RM 2,54 | 2 |  |
+| J5 | Akku 18650 | – | Lötbohrungen für 0,75 mm² | 1 | 20-AWG-Litze |
+
 ## Dateien
 
 - Schaltplan: [SVG](https://raw.githubusercontent.com/Wyphorn/MarioKartRC/main/docs/images/controller/schematic.svg) · [PDF](https://github.com/Wyphorn/MarioKartRC/raw/main/docs/images/controller/schematic.pdf)

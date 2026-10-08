@@ -69,6 +69,30 @@ Die Status-LED (WS2812B) sitzt hier und nicht auf dem [[Kart-Board]], weil sie h
 
 Die Platine hat **sechs Befestigungslöcher**: zwei innen für das alte Carrera-Chassis, vier außen für das neue.
 
+## Teileliste
+
+Alle Bauteile auf dieser Platine, direkt aus dem Schaltplan. Dieselbe Liste gibt es als [CSV-Datei](https://github.com/Wyphorn/MarioKartRC/blob/main/docs/bom/switch.csv). Module, Kabel und alles, was außerhalb der Platine sitzt, stehen mit Bezugsquellen unter [[Nachbauen]].
+
+Widerstände und Kondensatoren sind Standardware. Die Bauform 0805 bzw. 1206 und der Wert reichen zum Bestellen. Größere Keramikkondensatoren (10 µF, 22 µF) möglichst als X7R mit mindestens 16 V.
+
+| Referenz | Funktion | Wert | Bauform | Anzahl | Bestellnummer / Hinweis |
+|---|---|---|---|---|---|
+| Q1, Q2 | Verpolschutz und Hauptschalter (gegeneinander) | AO4407A | SOIC-8 | 2 | AO4407A (Alpha & Omega) |
+| R1 | Gate-Widerstand Q1/Q2 | 100k | 0805 | 1 |  |
+| SW1 | Hauptschalter | 2P3T | Schiebeschalter 2P3T, 8 Pins | 1 |  |
+| D2 | Trenndiode zum Puffer | SS34 | SMA | 1 |  |
+| C3 | Puffer gegen Kontaktabrisse (optional) | 2200 µF / 10 V | Elko SMD Ø12,5 × 13,5 mm | 1 | EEEFK1A222AQ (Panasonic) |
+| D1 | Status-LED | WS2812B | PLCC-4, 5 × 5 mm | 1 |  |
+| C1 | Stütze 5 V an der LED | 100 nF | 0805 | 1 |  |
+| C2 | Stütze 5 V | 22 µF | 1206 | 1 |  |
+| J5 | Akku 2S | – | Lötbohrungen für 0,75 mm² | 1 | 20-AWG-Litze |
+| J2 | B+ / B− zum BTS7960 (direkt gesteckt) | – | 2 Drahtstifte, RM 5,0 | 1 | Kupferdraht |
+| J6 | Signale zum BTS7960 (direkt gesteckt) | – | Stiftleiste 2×04, RM 2,54 | 1 |  |
+| J1 | Flachbandkabel vom Kart-Board | – | Wannenstecker 2×4, RM 2,54 | 1 |  |
+| J3 | Batteriespannung zum Kart-Board | – | Lötbohrungen für 0,75 mm² | 1 | 20-AWG-Litze |
+| J4 | Figur (10× WS2812B) | – | Stiftleiste 1×03, RM 2,54 | 1 |  |
+| +Batt1, +5V1, GND1 | Messpunkte (kein Bauteil) | – | Lötpad Ø2 mm | 3 |  |
+
 ## Dateien
 
 - Schaltplan: [SVG](https://raw.githubusercontent.com/Wyphorn/MarioKartRC/main/docs/images/switch/schematic.svg) · [PDF](https://github.com/Wyphorn/MarioKartRC/raw/main/docs/images/switch/schematic.pdf)

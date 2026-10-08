@@ -106,6 +106,50 @@ Die engste Stelle liegt 254 mV auseinander, das Rauschen des ADC bei etwa 50 mV.
 
 **Analoge Messungen nur auf GPIO0–6:** Nur dort liegt der ADC1 des C6. **Freigehalten:** GPIO8/9 (Bootmodus) und GPIO12/13 (USB).
 
+## Teileliste
+
+Alle Bauteile auf dieser Platine, direkt aus dem Schaltplan. Dieselbe Liste gibt es als [CSV-Datei](https://github.com/Wyphorn/MarioKartRC/blob/main/docs/bom/kart.csv). Module, Kabel und alles, was außerhalb der Platine sitzt, stehen mit Bezugsquellen unter [[Nachbauen]].
+
+Widerstände und Kondensatoren sind Standardware. Die Bauform 0805 bzw. 1206 und der Wert reichen zum Bestellen. Größere Keramikkondensatoren (10 µF, 22 µF) möglichst als X7R mit mindestens 16 V.
+
+| Referenz | Funktion | Wert | Bauform | Anzahl | Bestellnummer / Hinweis |
+|---|---|---|---|---|---|
+| U1 | Mikrocontroller | ESP32-C6-SUPERMINI | Modul, 2 × Stiftleiste 1×10 | 1 | Modul, siehe [[Nachbauen]] |
+| U6 | 5-V-Schaltregler, 2 A | AP63205WU | TSOT-23-6 | 1 | AP63205WU-7 (Diodes) |
+| L1 | Spule des 5-V-Reglers | 4,7 µH | SMD 6 × 6 mm | 1 | SRN6045-4R7Y (Bourns) |
+| C1 | Eingang 5-V-Regler | 10 µF | 1206 | 1 |  |
+| C2 | Ausgang 5-V-Regler | 22 µF | 1206 | 1 |  |
+| C3 | Bootstrap des Reglers (BST–SW) | 100 nF | 0805 | 1 |  |
+| C6 | Stütze 5-V-Schiene | 100 nF | 0805 | 1 |  |
+| C10 | Stütze 5-V-Schiene | 22 µF | 1206 | 1 |  |
+| C5 | Puffer am Servo | 220 µF | Elko SMD Ø6,3 × 5,4 mm | 1 | Markentyp, ≥ 10 V |
+| C8 | Puffer am Servo | 22 µF | 1206 | 1 |  |
+| R16 | Spannungsteiler Akku-Messung, oben | 100k | 0805 | 1 |  |
+| R14 | Spannungsteiler Akku-Messung, unten | 47k | 0805 | 1 |  |
+| C7 | Filter Akku-Messung | 100 nF | 0805 | 1 |  |
+| SW1 | Figurenwahl | 4-fach | DIP-Schalter 4-fach, Piano | 1 |  |
+| R9 | Figurenwahl: Widerstand nach 3,3 V | 10k | 0805 | 1 |  |
+| R8, R10, R13, R15 | Figurenwahl: je einer pro DIP-Schalter | 4,7k / 10k / 20k / 51k | 0805 | 4 |  |
+| C9 | Filter Figurenwahl | 100 nF | 0805 | 1 |  |
+| R11, R12 | Pulldown an den Motor-PWM-Leitungen | 10k | 0805 | 2 |  |
+| R17 | Serienwiderstand LED-Daten | 330 | 0805 | 1 |  |
+| Q1 | Schalter IR-LEDs | MMBT2222A | SOT-23 | 1 |  |
+| Q2 | Schalter Front- und Hecklicht | MMBT2222A | SOT-23 | 1 |  |
+| Q3 | Schalter Rückfahrlicht | MMBT2222A | SOT-23 | 1 |  |
+| R1, R2, R3 | Basiswiderstände Q1–Q3 | 1k | 0805 | 3 |  |
+| R4, R5, R6 | Basis-Pulldowns Q1–Q3 | 10k | 0805 | 3 |  |
+| U2 | Soundmodul DFPlayer Mini (Steckplatz) | DFPlayer Mini | Stiftleiste 1×08, RM 2,54 | 1 | Modul, siehe [[Nachbauen]] |
+| R7 | Serienwiderstand UART zum DFPlayer | 1k | 0805 | 1 |  |
+| U3 | Lagesensor LSM6DS3 (Steckplatz) | LSM6DS3 | Stiftleiste 1×07, RM 2,54 | 1 | Modul, siehe [[Nachbauen]] |
+| J2 | Servo | – | JST-XH 3-polig, stehend | 1 |  |
+| J3 | Flachbandkabel zum Schalter-Platinchen | – | Wannenstecker 2×4, RM 2,54 | 1 |  |
+| J4 | Batteriespannung vom Schalter-Platinchen | – | Lötbohrungen für 0,75 mm² | 1 | 20-AWG-Litze |
+| J5 | Lautsprecher | – | Stiftleiste 1×02, RM 2,54 | 1 |  |
+| J7 | IR-LEDs | – | Stiftleiste 1×02, RM 2,54 | 1 |  |
+| J8 | Front- und Hecklicht | – | Stiftleiste 1×02, RM 2,54 | 1 |  |
+| J9 | Rückfahrlicht | – | Stiftleiste 1×02, RM 2,54 | 1 |  |
+| +Batt1, +5V1, +3V3, GND1 | Messpunkte (kein Bauteil) | – | Lötpad Ø2 mm | 4 |  |
+
 ## Dateien
 
 - Schaltplan: [SVG](https://raw.githubusercontent.com/Wyphorn/MarioKartRC/main/docs/images/kart/schematic.svg) · [PDF](https://github.com/Wyphorn/MarioKartRC/raw/main/docs/images/kart/schematic.pdf)
