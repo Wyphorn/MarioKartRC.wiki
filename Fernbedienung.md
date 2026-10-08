@@ -151,7 +151,7 @@ Widerstände und Kondensatoren sind Standardware. Die Bauform 0805 bzw. 1206 und
 | R18, R19, R20, R21 | Pull-ups der vier Tasten | 10k | 0805 | 4 |  |
 | D1 | Status-LED | WS2812B | PLCC-4, 5 × 5 mm | 1 |  |
 | R6 | Serienwiderstand LED-Daten | 330 | 0805 | 1 |  |
-| J9 | Ausgang LED-Kette (weitere WS2812B) | – | Stiftleiste 1×03, RM 2,54 | 1 |  |
+| J9 | Ausgang LED-Kette: reserviert für weitere WS2812B, z. B. indirekte Beleuchtung des Gehäuses | – | Stiftleiste 1×03, RM 2,54 | 1 |  |
 | Q2 | Schalter Rumble-Motoren | MMBT2222A | SOT-23 | 1 |  |
 | R3 | Basiswiderstand Q2 | 1k | 0805 | 1 |  |
 | R7 | Basis-Pulldown Q2 | 10k | 0805 | 1 |  |
