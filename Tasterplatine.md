@@ -27,8 +27,6 @@ Im Menü der Fernbedienung bestätigst du mit Grün und gehst mit Rot zurück. W
 
 Alle Bauteile auf dieser Platine, direkt aus dem Schaltplan. Dieselbe Liste gibt es als [CSV-Datei](https://github.com/Wyphorn/MarioKartRC/blob/main/docs/bom/buttons.csv). Module, Kabel und alles, was außerhalb der Platine sitzt, stehen mit Bezugsquellen unter [[Nachbauen]].
 
-Widerstände und Kondensatoren sind Standardware. Die Bauform 0805 bzw. 1206 und der Wert reichen zum Bestellen. Größere Keramikkondensatoren (10 µF, 22 µF) möglichst als X7R mit mindestens 16 V.
-
 | Referenz | Funktion | Wert | Bauform | Anzahl | Bestellnummer / Hinweis |
 |---|---|---|---|---|---|
 | SW1 | Taste Rot | – | Taster 12 × 12 mm, THT | 1 | siehe [[Nachbauen]] |
