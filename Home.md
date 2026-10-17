@@ -2,6 +2,8 @@
 
 https://github.com/user-attachments/assets/8145093d-6b52-427e-b976-827aad035321
 
+*Aktueller Stand (Oktober 2026): ein Kart mit dem [Kart-Board](Kart-Board) V1 nachts auf der Straße.*
+
 **Mario Kart auf der Straße:** Bis zu acht ferngesteuerte Autos fahren mit rund 30 km/h draußen gegeneinander, so wie im Spiel. Items, Zusammenstöße und Runden erkennt das System selbst. Jedes Auto hat eine Figur mit Licht und Sound, und auf der Fernbedienung brummt es, wenn du getroffen wirst.
 
 > **Fan-Projekt.** Das hier ist ein privates, nicht-kommerzielles Bastelprojekt. Es hat nichts mit Nintendo zu tun und will auch nicht so wirken. „Mario Kart“ und alle Figuren sind Marken von Nintendo.
