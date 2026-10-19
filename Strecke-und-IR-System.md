@@ -53,7 +53,7 @@ Eine LED mit ±40° in 2,6 cm Höhe beleuchtet am Boden einen Fleck mit **2,2 cm
 
 **Zwei Autos nebeneinander:** Ein Auto ist 26 cm breit, seine LEDs liegen auf 16 cm. Zwischen den äußeren LEDs zweier Autos, die sich berühren, bleiben 10 cm. Das ist mehr als ein Leuchtfleck mit 4,4 cm Durchmesser, die Kennungen können sich nicht überlagern.
 
-**Zeit:** Bei 30 km/h legt ein Auto 8,3 mm pro Millisekunde zurück. Über einem Leuchtfleck von 4,4 cm bleibt es also rund **5 ms**. Ein Kennungspaket dauert etwa 2,4 ms, das passt zweimal hinein.
+**Zeit:** Bei 20 km/h legt ein Auto 5,6 mm pro Millisekunde zurück. Über einem Leuchtfleck von 4,4 cm bleibt es also rund **8 ms**. Ein Kennungspaket dauert etwa 2,4 ms, das passt dreimal hinein.
 
 Die Empfänger einer Reihe arbeiten als **ODER**: Es reicht, wenn einer die Kennung sieht.
 
