@@ -1,6 +1,6 @@
 ![Schalter-Platinchen](https://raw.githubusercontent.com/Wyphorn/MarioKartRC/main/docs/images/switch/3d_iso.jpg)
 
-Das Schalter-Platinchen (im KiCad-Projekt „Mario Kart PCB Switch“, 56 × 50 mm) sitzt im Auto auf der Motorseite direkt unter dem BTS7960, und zwar so genau, dass das Motortreiber-Modul ohne ein einziges Kabel angeschlossen ist: Die 2×4-Stiftleiste für die Steuersignale und die beiden Stifte für B+ und B− kommen direkt vom Platinchen. Hier kommt auch der Akku an, und von hier aus wird verteilt. Es hat vier Aufgaben:
+Das Schalter-Platinchen (im KiCad-Projekt „Mario Kart PCB Switch“, 56 × 50 mm) sitzt im Auto auf der Motorseite direkt unter dem BTS7960, und zwar so genau, dass das Motortreiber-Modul ohne ein einziges Kabel angeschlossen ist: Die Werks-Stiftleiste des Moduls (2×4, Steuersignale) steckt in einer Buchsenleiste auf dem Platinchen, und die beiden Stifte für B+ und B− kommen direkt vom Platinchen. Hier kommt auch der Akku an, und von hier aus wird verteilt. Es hat vier Aufgaben:
 
 1. **Verpolschutz:** verkehrt eingelegte Zellen dürfen nichts kaputt machen.
 2. **Hauptschalter:** aus heißt wirklich aus.
@@ -64,7 +64,7 @@ Die Status-LED (WS2812B) sitzt hier und nicht auf dem [[Kart-Board]], weil sie h
 | J2 | B+ / B− zum BTS7960: zwei Stifte, direkt in die Anschlüsse des Moduls gesteckt (Raster 5,0 mm) |
 | J3 | Batteriespannung zum Kart-Board (gepuffert) |
 | J1 | Flachbandkabel vom Kart-Board: 5 V, GND, PWM vorwärts/rückwärts, LED-Daten |
-| J6 | 2×4-Stiftleiste direkt in den Steckverbinder des BTS7960: PWM, Enable, 5 V |
+| J6 | 2×4-Buchsenleiste, nimmt die Stiftleiste des BTS7960 auf: PWM, Enable, 5 V |
 | J4 | Figur (10× WS2812B) |
 
 Die Platine hat **sechs Befestigungslöcher**: zwei innen für das alte Carrera-Chassis, vier außen für das neue.
@@ -87,7 +87,7 @@ Widerstände und Kondensatoren sind Standardware. Die Bauform 0805 bzw. 1206 und
 | C2 | Stütze 5 V | 22 µF | 1206 | 1 |  |
 | J5 | Akku 2S | – | Lötbohrungen für 0,75 mm² | 1 | 20-AWG-Litze |
 | J2 | B+ / B− zum BTS7960 (direkt gesteckt) | – | 2 Drahtstifte, RM 5,0 | 1 | Kupferdraht |
-| J6 | Signale zum BTS7960 (direkt gesteckt) | – | Stiftleiste 2×04, RM 2,54 | 1 |  |
+| J6 | Signale zum BTS7960 (direkt gesteckt) | – | Buchsenleiste 2×04, RM 2,54 | 1 | Die Stiftleiste bringt das BTS-Modul ab Werk mit. |
 | J1 | Flachbandkabel vom Kart-Board | – | Wannenstecker 2×4, RM 2,54 | 1 |  |
 | J3 | Batteriespannung zum Kart-Board | – | Lötbohrungen für 0,75 mm² | 1 | 20-AWG-Litze |
 | J4 | Figur (10× WS2812B) | – | Stiftleiste 1×03, RM 2,54 | 1 |  |
